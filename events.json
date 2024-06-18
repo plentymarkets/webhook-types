@@ -1,26 +1,32 @@
 {
    "order.created": {
       "name": "Order created",
-      "description": "Order created successfully."
+      "description": "Order created successfully.",
+      "isWebstoreContext": true
    },
    "order.updated": {
       "name": "Order updated",
-      "description": "Order updated successfully."
+      "description": "Order updated successfully.",
+      "isWebstoreContext": true
    },
    "order.deleted": {
       "name": "Order deleted",
-      "description": "Order deleted successfully."
+      "description": "Order deleted successfully.",
+      "isWebstoreContext": true
    },
    "order.sales-order-created": {
       "name": "Sales order created",
-      "description": "Sales order created successfully."
+      "description": "Sales order created successfully.",
+      "isWebstoreContext": true
    },
    "plugin.after-build": {
       "name": "Plugin set built",
-      "description": "Plugin set was built successfully."
+      "description": "Plugin set was built successfully.",
+      "isWebstoreContext": false
    },
    "test-event": {
       "name": "Test event",
-      "description": "Event used for triggering webhook test."
+      "description": "Event used for triggering webhook test.",
+      "isWebstoreContext": false
    }
 }
