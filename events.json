@@ -15,6 +15,18 @@
       "name": "Sales order created",
       "description": "Sales order created successfully."
    },
+   "item.created": {
+      "name": "Item created",
+      "description": "Item created successfully."
+   },
+   "item.updated": {
+      "name": "Item updated",
+      "description": "Item updated successfully."
+   },
+   "item.deleted": {
+      "name": "Item deleted",
+      "description": "Item deleted successfully."
+   },
    "plugin.after-build": {
       "name": "Plugin set built",
       "description": "Plugin set was built successfully."
